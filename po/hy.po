@@ -3,222 +3,235 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-01-24 22:32+0000\n"
-"PO-Revision-Date: 2016-05-27 15:28+0000\n"
-"Last-Translator: Maxwell Barvian <Unknown>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
+"PO-Revision-Date: 2026-11-27 21:04+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/installer/"
+"initial-setup/hy/>\n"
+"Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2016-09-27 06:39+0000\n"
-"X-Generator: Launchpad (build 18204)\n"
 
 #: src/Application.vala:39
 msgid "Create a User"
-msgstr ""
+msgstr "Ստեղծել օգտատեր"
 
 #: src/Helpers/LocaleHelper.vala:132 src/Views/KeyboardLayoutView.vala:172
 #, c-format
 msgid "%s…"
-msgstr ""
+msgstr "%s…"
 
 #: src/Objects/KeyboardVariant.vala:27
 msgid "Default"
-msgstr ""
+msgstr "Լռելյայն"
 
 #: src/Views/AccountView.vala:58
 msgid "Create an Account"
-msgstr ""
+msgstr "Ստեղծեք հաշիվ"
 
 #: src/Views/AccountView.vala:69
 msgid "Full Name"
-msgstr ""
+msgstr "Անուն և ազգանուն"
 
 #: src/Views/AccountView.vala:75
 msgid "Username"
-msgstr ""
+msgstr "Օգտանուն"
 
 #: src/Views/AccountView.vala:90
 msgid "Choose a Password"
-msgstr ""
+msgstr "Ընտրեք գաղտնաբառ"
 
 #: src/Views/AccountView.vala:109
 msgid "Confirm Password"
-msgstr ""
+msgstr "Հաստատեք գաղտնաբառը"
 
 #: src/Views/AccountView.vala:122
 msgid "Device name"
-msgstr ""
+msgstr "Սարքի անուն"
 
 #: src/Views/AccountView.vala:125
 msgid ""
 "Visible to other devices when sharing, e.g. with Bluetooth or over the "
 "network."
 msgstr ""
+"Տեսանելի է այլ սարքերին համօգտագործման ժամանակ, օրինակ՝ Bluetooth-ով կամ "
+"ցանցով։"
 
 #: src/Views/AccountView.vala:135
 #, c-format
 msgid "Unable to setup Hostname interface: %s"
-msgstr ""
+msgstr "Չհաջողվեց կարգաբերել հոսթի անվան ինտերֆեյսը՝ %s"
 
 #: src/Views/AccountView.vala:166 src/Views/KeyboardLayoutView.vala:40
 #: src/Views/NetworkView.vala:68
-#, fuzzy
 msgid "Back"
-msgstr "Ետ"
+msgstr "Հետ"
 
 #: src/Views/AccountView.vala:170
 msgid "Finish Setup"
-msgstr ""
+msgstr "Ավարտել կարգավորումը"
 
 #: src/Views/AccountView.vala:235
 msgid "Acceptable password"
-msgstr ""
+msgstr "Ընդունելի գաղտնաբառ"
 
 #: src/Views/AccountView.vala:237
 msgid "Good password"
-msgstr ""
+msgstr "Լավ գաղտնաբառ"
 
 #: src/Views/AccountView.vala:239
 msgid "Great password"
-msgstr ""
+msgstr "Գերազանց գաղտնաբառ"
 
 #: src/Views/AccountView.vala:260
 msgid "Passwords do not match"
-msgstr ""
+msgstr "Գաղտնաբառերը չեն համընկնում"
 
 #: src/Views/AccountView.vala:266
 msgid "Passwords match"
-msgstr ""
+msgstr "Գաղտնաբառերը համընկնում են"
 
 #: src/Views/AccountView.vala:301
 msgid "The chosen username is already taken"
-msgstr ""
+msgstr "Ընտրված օգտանունն արդեն զբաղված է"
 
 #: src/Views/AccountView.vala:303
 msgid ""
 "A username must only contain lowercase letters, numbers, hyphens, and "
 "underscores, without spaces"
 msgstr ""
+"Օգտանունը պետք է պարունակի միայն փոքրատառեր, թվեր, գծիկներ և ընդգծման նշաններ"
+"՝ առանց բացատների"
 
 #: src/Views/AccountView.vala:368
 #, c-format
 msgid "Creating an account for “%s” failed"
-msgstr ""
+msgstr "«%s»-ի համար հաշիվ ստեղծելը ձախողվեց"
 
 #: src/Views/AccountView.vala:375
 #, c-format
 msgid "Couldn't get permission to create an account for “%s”"
-msgstr ""
+msgstr "Չհաջողվեց թույլտվություն ստանալ «%s»-ի համար հաշիվ ստեղծելու"
 
 #: src/Views/AccountView.vala:390
 #, c-format
 msgid "Couldn't get permission to name this device “%s”"
-msgstr ""
+msgstr "Չհաջողվեց թույլտվություն ստանալ այս սարքը «%s» անվանելու"
 
 #: src/Views/AccountView.vala:394
 #, c-format
 msgid "Unable to name this device “%s”"
-msgstr ""
+msgstr "Չհաջողվեց այս սարքն անվանել «%s»"
 
 #: src/Views/AccountView.vala:445
 msgid "Initial Setup could not set your hostname."
-msgstr ""
+msgstr "Սկզբնական կարգավորումը չկարողացավ սահմանել Ձեր հոսթի անունը։"
 
 #: src/Views/AccountView.vala:464
 msgid ""
 "Initial Setup could not create this account. Without it, you will not be "
 "able to log in and may need to reinstall the OS."
 msgstr ""
+"Սկզբնական կարգավորումը չկարողացավ ստեղծել այս հաշիվը։ Առանց դրա չեք կարողանա "
+"մուտք գործել, և գուցե անհրաժեշտ լինի վերատեղադրել ՕՀ-ն։"
 
 #: src/Views/KeyboardLayoutView.vala:15
 msgid "Select Keyboard Layout"
-msgstr ""
+msgstr "Ընտրեք ստեղնաշարի դասավորությունը"
 
 #: src/Views/KeyboardLayoutView.vala:19
 msgid "Input Language"
-msgstr ""
+msgstr "Մուտքագրման լեզու"
 
 #: src/Views/KeyboardLayoutView.vala:25
 msgid "Type to test your layout"
-msgstr ""
+msgstr "Մուտքագրեք՝ դասավորությունը փորձարկելու համար"
 
 #: src/Views/KeyboardLayoutView.vala:28
 msgid "Show keyboard layout"
-msgstr ""
+msgstr "Ցուցադրել ստեղնաշարի դասավորությունը"
 
 #: src/Views/KeyboardLayoutView.vala:44 src/Views/LanguageView.vala:104
 #: src/Views/LanguageView.vala:179
 msgid "Select"
-msgstr ""
+msgstr "Ընտրել"
 
 #: src/Views/LanguageView.vala:67
 msgid "Languages"
-msgstr ""
+msgstr "Լեզուներ"
 
 #: src/Views/LanguageView.vala:246
 msgid "Use the right mouse button for primary click?"
-msgstr ""
+msgstr "Օգտագործե՞լ մկնիկի աջ կոճակը հիմնական սեղմման համար"
 
 #: src/Views/LanguageView.vala:247
 msgid ""
 "The right mouse button was used where a primary click was expected. You can "
 "choose to always use the right mouse button for primary click."
 msgstr ""
+"Մկնիկի աջ կոճակն օգտագործվեց այնտեղ, որտեղ սպասվում էր հիմնական սեղմում։ "
+"Կարող եք ընտրել, որ հիմնական սեղմման համար միշտ օգտագործվի աջ կոճակը։"
 
 #: src/Views/LanguageView.vala:248 src/Views/LanguageView.vala:255
 msgid "Right-Click as Primary"
-msgstr ""
+msgstr "Աջ սեղմումը՝ հիմնական"
 
 #: src/Views/LanguageView.vala:249 src/Views/LanguageView.vala:254
 msgid "Left-Click as Primary"
-msgstr ""
+msgstr "Ձախ սեղմումը՝ հիմնական"
 
 #: src/Views/LanguageView.vala:252
 msgid "Use the left mouse button for primary click?"
-msgstr ""
+msgstr "Օգտագործե՞լ մկնիկի ձախ կոճակը հիմնական սեղմման համար"
 
 #: src/Views/LanguageView.vala:253
 msgid ""
 "The left mouse button was used where a primary click was expected. You can "
 "choose to always use the left mouse button for primary click."
 msgstr ""
+"Մկնիկի ձախ կոճակն օգտագործվեց այնտեղ, որտեղ սպասվում էր հիմնական սեղմում։ "
+"Կարող եք ընտրել, որ հիմնական սեղմման համար միշտ օգտագործվի ձախ կոճակը։"
 
 #: src/Views/LanguageView.vala:323
 msgid "Select a Language"
-msgstr ""
+msgstr "Ընտրեք լեզու"
 
 #: src/Views/LanguageView.vala:348 src/Views/LanguageView.vala:408
 msgid "Currently active language"
-msgstr ""
+msgstr "Ներկայումս ակտիվ լեզու"
 
 #: src/Views/NetworkView.vala:30
 msgid "Connect Network"
-msgstr ""
+msgstr "Միացեք ցանցին"
 
 #: src/Views/NetworkView.vala:34
 msgid ""
 "An Internet connection is required to receive updates, install new apps, and "
 "connect to online services"
 msgstr ""
+"Թարմացումներ ստանալու, նոր հավելվածներ տեղադրելու և առցանց ծառայություններին "
+"միանալու համար անհրաժեշտ է համացանցային կապ"
 
 #. /Translators: for RTL languages, the UI is flipped
 #: src/Views/NetworkView.vala:44
 msgid ""
 "Choose a nearby wireless network from the network indicator in the top right."
-msgstr ""
+msgstr "Վերևի աջ անկյունում գտնվող ցանցի ինդիկատորից ընտրեք մոտակա անլար ցանց։"
 
 #: src/Views/NetworkView.vala:50
 msgid "Connect a network cable"
-msgstr ""
+msgstr "Միացրեք ցանցային մալուխ"
 
 #: src/Views/NetworkView.vala:72
 msgid "Skip"
-msgstr ""
+msgstr "Բաց թողնել"
 
 #: src/Views/NetworkView.vala:88
 msgid "Next"
-msgstr ""
+msgstr "Հաջորդը"
 
 #~ msgid "translator-credits"
 #~ msgstr ""
