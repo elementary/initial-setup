@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-01-24 22:32+0000\n"
-"PO-Revision-Date: 2026-11-27 21:04+0000\n"
+"PO-Revision-Date: 2026-12-03 20:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/installer/"
 "initial-setup/hy/>\n"
@@ -165,7 +165,7 @@ msgstr "Լեզուներ"
 
 #: src/Views/LanguageView.vala:246
 msgid "Use the right mouse button for primary click?"
-msgstr "Օգտագործե՞լ մկնիկի աջ կոճակը հիմնական սեղմման համար"
+msgstr "Օգտագործե՞լ մկնիկի աջ կոճակը հիմնական սեղմման համար?"
 
 #: src/Views/LanguageView.vala:247
 msgid ""
@@ -185,7 +185,7 @@ msgstr "Ձախ սեղմումը՝ հիմնական"
 
 #: src/Views/LanguageView.vala:252
 msgid "Use the left mouse button for primary click?"
-msgstr "Օգտագործե՞լ մկնիկի ձախ կոճակը հիմնական սեղմման համար"
+msgstr "Օգտագործե՞լ մկնիկի ձախ կոճակը հիմնական սեղմման համար?"
 
 #: src/Views/LanguageView.vala:253
 msgid ""
