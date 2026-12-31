@@ -1,8 +1,8 @@
 Source: io.elementary.initial-setup
 Section: x11
-Priority: extra
+Priority: optional
 Maintainer: elementary <builds@elementary.io>
-Build-Depends: debhelper (>= 10.5.1),
+Build-Depends: debhelper-compat (= 13),
                desktop-file-utils,
                gettext,
                iso-codes,
@@ -24,4 +24,5 @@ Package: io.elementary.initial-setup
 Architecture: any
 Depends: espeak, ${misc:Depends}, ${shlibs:Depends}
 Description: Perform essential OS setup
- Initial Setup assists users with essential tasks before a fresh install is usable.
+ Initial Setup assists users with essential tasks
+ before a fresh install is usable.
