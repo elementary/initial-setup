@@ -32,13 +32,13 @@ io.elementary.initial-setup (6.2.2) bionic; urgency=medium
   * Use larger icons in views (#140)
   * Ship own app icon (#145)
 
- -- elementary, Inc. <builds@elementary.io>  Mon, 12 Dec 2022 16:16:50 +0000
+ -- elementary <builds@elementary.io>  Mon, 12 Dec 2022 16:16:50 +0000
 
 io.elementary.initial-setup (6.2.1) bionic; urgency=medium
 
   * Release 6.2.1 (#144)
 
- -- elementary, Inc. <builds@elementary.io>  Fri, 21 Oct 2022 22:09:43 +0000
+ -- elementary <builds@elementary.io>  Fri, 21 Oct 2022 22:09:43 +0000
 
 io.elementary.initial-setup (6.2.0) bionic; urgency=medium
 
@@ -50,14 +50,14 @@ io.elementary.initial-setup (6.2.0) bionic; urgency=medium
   * LanguageView": Offer to switch to left-handed setup if right
     clicking "Next" (#133)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 12 May 2022 16:38:31 +0000
+ -- elementary <builds@elementary.io>  Thu, 12 May 2022 16:38:31 +0000
 
 io.elementary.initial-setup (6.1.1) bionic; urgency=medium
 
   * Release 6.1.1 (#123)
   * LocalHelper: use "common_name" instead of "name" (#122)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 26 Aug 2021 21:17:04 +0000
+ -- elementary <builds@elementary.io>  Thu, 26 Aug 2021 21:17:04 +0000
 
 io.elementary.initial-setup (6.1.0) bionic; urgency=medium
 
@@ -69,7 +69,7 @@ io.elementary.initial-setup (6.1.0) bionic; urgency=medium
   * Set hostname (#113)
   * LINGUAS: Add Panjabi and sort (#112)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 26 Aug 2021 02:08:54 +0000
+ -- elementary <builds@elementary.io>  Thu, 26 Aug 2021 02:08:54 +0000
 
 io.elementary.initial-setup (6.0.0) bionic; urgency=medium
 
@@ -95,7 +95,7 @@ io.elementary.initial-setup (6.0.0) bionic; urgency=medium
   * Fix disabled account after creation on focal (#81)
   * Add Gettext Updates to Actions
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 15 Jul 2021 22:57:19 +0000
+ -- elementary <builds@elementary.io>  Thu, 15 Jul 2021 22:57:19 +0000
 
 io.elementary.initial-setup (1.0.2) bionic; urgency=medium
 
@@ -104,10 +104,10 @@ io.elementary.initial-setup (1.0.2) bionic; urgency=medium
   * use secrets for git username and email in release pipeline (#77)
   * Update translation files
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 29 Oct 2019 17:07:37 +0000
+ -- elementary <builds@elementary.io>  Tue, 29 Oct 2019 17:07:37 +0000
 
 io.elementary.initial-setup (1.0.0) bionic; urgency=medium
 
   * Initial release
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 26 Sep 2019 22:49:49 -0600
+ -- elementary <builds@elementary.io>  Thu, 26 Sep 2019 22:49:49 -0600
